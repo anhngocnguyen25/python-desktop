@@ -1,11 +1,11 @@
--- Lược đồ cơ sở dữ liệu "eshop" theo hình ảnh đề bài.
+-- Lược đồ cơ sở dữ liệu "e_shop" theo hình ảnh đề bài.
 -- Chạy bằng: mysql -u root -p < schema.sql
 
-CREATE DATABASE IF NOT EXISTS eshop
+CREATE DATABASE IF NOT EXISTS e_shop
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
 
-USE eshop;
+USE e_shop;
 
 CREATE TABLE IF NOT EXISTS categories (
     id INT NOT NULL AUTO_INCREMENT,

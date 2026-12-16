@@ -7,7 +7,7 @@ mật khẩu vào mã nguồn:
 - DB_PORT      (mặc định: 3306)
 - DB_USER      (mặc định: root)
 - DB_PASSWORD  (mặc định: rỗng)
-- DB_NAME      (mặc định: eshop)
+- DB_NAME      (mặc định: e_shop)
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ class DatabaseConfig:
     port: int = 3306
     user: str = "root"
     password: str = ""
-    database: str = "eshop"
+    database: str = "e_shop"
 
     @classmethod
     def from_env(cls) -> "DatabaseConfig":
@@ -39,7 +39,7 @@ class DatabaseConfig:
             port=int(os.getenv("DB_PORT", "3306")),
             user=os.getenv("DB_USER", "root"),
             password=os.getenv("DB_PASSWORD", ""),
-            database=os.getenv("DB_NAME", "eshop"),
+            database=os.getenv("DB_NAME", "e_shop"),
         )
 
 

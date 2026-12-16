@@ -1,4 +1,4 @@
-"""Các lớp thực thể (Entity/DTO) của cơ sở dữ liệu eshop."""
+"""Các lớp thực thể (Entity/DTO) của cơ sở dữ liệu e_shop."""
 
 from models.category import Category
 from models.order import Order
