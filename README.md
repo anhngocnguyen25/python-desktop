@@ -134,7 +134,10 @@ Unit test dùng kết nối giả lập nên không cần MySQL thật:
 ```bash
 python -m unittest discover -s tests -v
 ```
+## Giao diện minh họa
 
+![Giao diện quản lý e_shop](images/ui_dt1.png)
+![Giao diện chỉnh sửa product](images/ui_dt2.png)
 ## Lưu ý
 
 - Không bao giờ nối chuỗi giá trị của người dùng vào câu SQL; luôn dùng
